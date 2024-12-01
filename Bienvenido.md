@@ -1,4 +1,4 @@
-## Wiki de Turnero-Speech, bienvenido: Guía de Instalación
+## Wiki de Turnero-Speech: Guía de Instalación
 
 ### Requisitos Previos
 
@@ -33,7 +33,7 @@
    ```Bash
    poetry install
 
-   **Las dependencias y sus versiones se detallan en 
+   5.1 **Las dependencias y sus versiones se detallan en 
    ```Bash
    /Turnero-Speech/pyproject.toml
 
