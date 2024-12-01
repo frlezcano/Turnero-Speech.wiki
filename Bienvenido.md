@@ -33,7 +33,7 @@
    ```Bash
    poetry install
 
-   5.1 **Las dependencias y sus versiones se detallan en 
+5.1 **Las dependencias y sus versiones se detallan en 
    ```Bash
    /Turnero-Speech/pyproject.toml
 
