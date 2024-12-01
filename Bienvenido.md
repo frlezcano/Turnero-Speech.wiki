@@ -17,7 +17,7 @@
    ```Bash
    venv versions
 
-   Si no encuentras la versión 3.12, instálala:
+* **Si no encuentras la versión 3.12, instálala:
    ```Bash
    venv install 3.12
 
