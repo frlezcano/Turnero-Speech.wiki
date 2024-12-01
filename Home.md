@@ -33,7 +33,9 @@
    ```Bash
    poetry install
 
-   Las dependencias y sus versiones se detallan en /Turnero-Speech/pyproject.toml.
+   **Las dependencias y sus versiones se detallan en 
+   ```Bash
+   /Turnero-Speech/pyproject.toml
 
 ### Reproducción de Audio (FFmpeg)
 
@@ -48,7 +50,6 @@ Para reproducir el audio generado, necesitarás FFmpeg.
    sudo apt install ffmpeg
 
 * **windows:**
-   ```bash
    Consulta la documentación oficial de FFmpeg para obtener instrucciones específicas, si no te da la pantalla azul XD
 
 
